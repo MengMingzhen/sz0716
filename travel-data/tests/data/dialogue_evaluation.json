@@ -1,0 +1,15 @@
+[
+  {"text":"我要申请退款", "route":"task", "kind":"refund"},
+  {"text":"退款后优惠券什么时候退还？", "route":"knowledge"},
+  {"text":"我想了解酒店的退款政策", "route":"knowledge", "semantic":{"intent":"refund"}},
+  {"text":"查询订单 ORD123456", "route":"task", "kind":"order"},
+  {"text":"明天有什么行程安排", "route":"task", "kind":"itinerary"},
+  {"text":"转人工客服", "route":"handoff"},
+  {"text":"人工", "route":"handoff"},
+  {"text":"有什么产品", "route":"product_overview"},
+  {"text":"删除这个订单", "route":"order_deletion_help"},
+  {"text":"我已经到酒店，前台说没有我的订单，不能入住", "route":"handoff"},
+  {"text":"帮我处理下", "route":"ambiguous"},
+  {"text":"你好", "route":"smalltalk"},
+  {"text":"取消这次申请", "route":"cancel"}
+]
